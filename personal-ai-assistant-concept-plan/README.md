@@ -1,4 +1,4 @@
-# Design Your First AI-Powered Personal Assistant -- Concept Plan
+# AI-Powered Personal Assistant -- Concept Plan
 
 **Course:** Claude Academy -- AI Fluency: Framework Foundations\
 **Lesson:** 7 -- Project Planning and Delegation\
