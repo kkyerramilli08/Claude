@@ -27,4 +27,5 @@ Concept design completed. Implementation is not part of this project.
 ## Project Resources
 
 - [View Complete Concept Plan (PDF)](./Personal-AI-Assistant-Concept-Plan-Full.pdf)
+- [View Project Presentation (PPTX)](./Personal-AI-Assistant-Concept-Plan.pptx) 
 - [View Project Screenshots](./screenshots/)
