@@ -1,31 +1,27 @@
-# Personal AI Assistant – Concept Plan
+# Design Your First AI-Powered Personal Assistant -- Concept Plan
+
+**Course:** Claude Academy -- AI Fluency: Framework Foundations\
+**Lesson:** 7 -- Project Planning and Delegation\
+**Project Type:** Concept Design
 
 ## Project Overview
 
-This project presents a concept for designing an AI-powered personal assistant to help users organise information, manage priorities, and reduce repetitive tasks.
+This project presents a concept plan for an AI-powered personal
+assistant. It outlines the assistant's purpose, key capabilities,
+intended users, and potential implementation approach.
 
-The concept focuses on creating a practical, user-controlled assistant that understands context, maintains clear separation between topics, and provides focused, relevant responses.
+The goal is to demonstrate project planning and delegation concepts when
+designing an AI-powered solution.
 
-## Key Areas
-
-- **Purpose:** Simplify everyday information and task management.
-- **Core Capabilities:** Information retrieval, priority management, and task recall.
-- **System Components:** Input, memory, reasoning, tools, and output.
-- **User Control:** Permission-based memory and approval before taking actions.
-- **Interaction Flow:** Understand the request, check context, clarify when necessary, and respond appropriately.
-
-## Project Deliverables
-
-- Complete Concept Plan (PDF)
-- Project Presentation (PPTX)
-- Supporting Project Visual
-
-## Project Status
-
-Concept design completed. Implementation is not part of this project.
+**Note:** This is a concept design project. The assistant has not been
+developed or implemented.
 
 ## Project Resources
 
-- [View Complete Concept Plan (PDF)](./Personal-AI-Assistant-Concept-Plan-Full.pdf)
-- [View Project Presentation (PPTX)](./Personal-AI-Assistant-Concept-Plan.pptx)
-- [View Project Screenshots](./screenshots/)
+-   [View Complete Project Document
+    (PDF)](./Personal-AI-Assistant-Concept-Plan-Full.pdf)
+-   [View Screenshots](./screenshots/)
+
+## Presentation
+
+The project presentation will be added separately.
