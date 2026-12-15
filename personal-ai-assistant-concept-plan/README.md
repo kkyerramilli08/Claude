@@ -1,6 +1,11 @@
 # Design your First AI-Powered Personal Assistant -- Concept Plan
 
--- Project Planning and Delegation\
+Project boundaries
+- Category: Creative.
+- Nature: Concept planning and design.
+- Scope: Purpose, key features, everyday applications and basic components.
+- No actual coding, building or implementation.
+**Project Type:**-- Project Planning and Delegation\
 **Project Type:** Concept Design
 
 ## Project Overview
