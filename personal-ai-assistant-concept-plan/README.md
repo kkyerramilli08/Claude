@@ -25,7 +25,7 @@ developed or implemented.
 -   [View Complete Project Document
     (PDF)](./Personal-AI-Assistant-Concept-Plan-Full.pdf)
 -   [View Screenshots](./screenshots/)
--   - [View Project Presentation (PPTX)](./Lesson%207-%20Personal-AI-Assistant-Concept-Plan.pptx)
+-   [View Project Presentation (PPTX)](./Lesson%207-%20Personal-AI-Assistant-Concept-Plan.pptx)
 
 ## Presentation
 
